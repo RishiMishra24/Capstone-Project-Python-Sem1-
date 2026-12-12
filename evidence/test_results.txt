@@ -1,0 +1,9 @@
+test_add_update_search_delete (test_taskflow.TaskFlowTests.test_add_update_search_delete) ... ok
+test_duplicate_text_search_and_category_filter (test_taskflow.TaskFlowTests.test_duplicate_text_search_and_category_filter) ... ok
+test_invalid_title_category_priority_status_and_date (test_taskflow.TaskFlowTests.test_invalid_title_category_priority_status_and_date) ... ok
+test_unknown_id_and_boundary_empty_database (test_taskflow.TaskFlowTests.test_unknown_id_and_boundary_empty_database) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.285s
+
+OK

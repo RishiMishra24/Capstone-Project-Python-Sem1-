@@ -1,0 +1,7 @@
+id,title,category,priority,status,due_date,created_at,completed_at,notes
+1,Prepare project outline,Study,High,Completed,2026-12-08,2026-12-05T09:00:00,2026-12-06T10:30:00,Defined project milestones
+2,Review Python functions,Study,Medium,Completed,2026-12-10,2026-12-06T11:00:00,2026-12-08T16:15:00,Practice modular design
+3,Build task tracker,Work,High,In Progress,2026-12-15,2026-12-07T09:15:00,,Implement CRUD workflow
+4,Submit weekly report,Work,High,Pending,2026-12-18,2026-12-09T13:00:00,,Summarize progress
+5,Take a walk,Health,Low,Completed,2026-12-11,2026-12-10T08:00:00,2026-12-10T18:00:00,Daily activity
+6,Plan weekend groceries,Personal,Medium,Pending,2026-12-14,2026-12-11T17:20:00,,

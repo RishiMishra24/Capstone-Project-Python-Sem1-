@@ -1,0 +1,24 @@
+TaskFlow CRUD demonstration (isolated temporary CSV)
+=============================================
+
+Command: python taskflow.py --data evidence\demo_tasks.csv add Finish lesson notes --category Study --priority High
+Added task 1: Finish lesson notes
+Exit code: 0
+
+Command: python taskflow.py --data evidence\demo_tasks.csv update 1 --status Completed
+Updated task 1: Finish lesson notes [Completed]
+Exit code: 0
+
+Command: python taskflow.py --data evidence\demo_tasks.csv search lesson --status Completed
+ID   Task                         Category   Priority  Status       Due date  
+--------------------------------------------------------------------------------
+1    Finish lesson notes          Study      High      Completed    �         
+Exit code: 0
+
+Command: python taskflow.py --data evidence\demo_tasks.csv delete 1
+Deleted task 1.
+Exit code: 0
+
+Command: python taskflow.py --data evidence\demo_tasks.csv list
+No matching tasks.
+Exit code: 0

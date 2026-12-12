@@ -1,0 +1,8 @@
+ID   Task                         Category   Priority  Status       Due date  
+--------------------------------------------------------------------------------
+1    Prepare project outline      Study      High      Completed    2026-12-08
+2    Review Python functions      Study      Medium    Completed    2026-12-10
+3    Build task tracker           Work       High      In Progress  2026-12-15
+4    Submit weekly report         Work       High      Pending      2026-12-18
+5    Take a walk                  Health     Low       Completed    2026-12-11
+6    Plan weekend groceries       Personal   Medium    Pending      2026-12-14
